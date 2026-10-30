@@ -1,0 +1,1210 @@
+﻿artist_id,language,name,source
+A0001,en,H.O.T.,artist_name_en
+A0001,ja,H.O.T.,artist_name_en
+A0001,zh,H.O.T.,artist_name_en
+A0002,en,S.E.S.,artist_name_en
+A0002,ja,S.E.S.,artist_name_en
+A0002,zh,S.E.S.,artist_name_en
+A0003,en,Shinhwa,artist_name_en
+A0003,ja,Shinhwa,artist_name_en
+A0003,zh,Shinhwa,artist_name_en
+A0004,en,g.o.d,artist_name_en
+A0004,ja,g.o.d,artist_name_en
+A0004,zh,g.o.d,artist_name_en
+A0005,en,Fin.K.L,artist_name_en
+A0005,ja,Fin.K.L,artist_name_en
+A0005,zh,Fin.K.L,artist_name_en
+A0006,en,BoA,artist_name_en
+A0006,ja,BoA,artist_name_en
+A0006,zh,BoA,artist_name_en
+A0007,en,Baby V.O.X,artist_name_en
+A0007,ja,Baby V.O.X,artist_name_en
+A0007,zh,Baby V.O.X,artist_name_en
+A0008,en,TVXQ,artist_name_en
+A0008,ja,TVXQ,artist_name_en
+A0008,zh,TVXQ,artist_name_en
+A0009,en,SUPER JUNIOR,artist_name_en
+A0009,ja,SUPER JUNIOR,artist_name_en
+A0009,zh,SUPER JUNIOR,artist_name_en
+A0010,en,BIGBANG,artist_name_en
+A0010,ja,BIGBANG,artist_name_en
+A0010,zh,BIGBANG,artist_name_en
+A0011,en,2NE1,artist_name_en
+A0011,ja,2NE1,artist_name_en
+A0011,zh,2NE1,artist_name_en
+A0012,en,Girls' Generation,artist_name_en
+A0012,ja,Girls' Generation,artist_name_en
+A0012,zh,Girls' Generation,artist_name_en
+A0013,en,Wonder Girls,artist_name_en
+A0013,ja,Wonder Girls,artist_name_en
+A0013,zh,Wonder Girls,artist_name_en
+A0014,en,KARA,artist_name_en
+A0014,ja,KARA,artist_name_en
+A0014,zh,KARA,artist_name_en
+A0015,en,SHINee,artist_name_en
+A0015,ja,SHINee,artist_name_en
+A0015,zh,SHINee,artist_name_en
+A0016,en,BEAST,artist_name_en
+A0016,ja,BEAST,artist_name_en
+A0016,zh,BEAST,artist_name_en
+A0017,en,INFINITE,artist_name_en
+A0017,ja,INFINITE,artist_name_en
+A0017,zh,INFINITE,artist_name_en
+A0018,en,miss A,artist_name_en
+A0018,ja,miss A,artist_name_en
+A0018,zh,miss A,artist_name_en
+A0019,en,f(x),artist_name_en
+A0019,ja,f(x),artist_name_en
+A0019,zh,f(x),artist_name_en
+A0020,en,SISTAR,artist_name_en
+A0020,ja,SISTAR,artist_name_en
+A0020,zh,SISTAR,artist_name_en
+A0021,en,B.A.P,artist_name_en
+A0021,ja,B.A.P,artist_name_en
+A0021,zh,B.A.P,artist_name_en
+A0022,en,BTS,artist_name_en
+A0022,ja,BTS,artist_name_en
+A0022,zh,BTS,artist_name_en
+A0023,en,EXO,artist_name_en
+A0023,ja,EXO,artist_name_en
+A0023,zh,EXO,artist_name_en
+A0024,en,TWICE,artist_name_en
+A0024,ja,TWICE,artist_name_en
+A0024,zh,TWICE,artist_name_en
+A0025,en,Red Velvet,artist_name_en
+A0025,ja,Red Velvet,artist_name_en
+A0025,zh,Red Velvet,artist_name_en
+A0026,en,MAMAMOO,artist_name_en
+A0026,ja,MAMAMOO,artist_name_en
+A0026,zh,MAMAMOO,artist_name_en
+A0027,en,GFRIEND,artist_name_en
+A0027,ja,GFRIEND,artist_name_en
+A0027,zh,GFRIEND,artist_name_en
+A0028,en,SEVENTEEN,artist_name_en
+A0028,ja,SEVENTEEN,artist_name_en
+A0028,zh,SEVENTEEN,artist_name_en
+A0029,en,GOT7,artist_name_en
+A0029,ja,GOT7,artist_name_en
+A0029,zh,GOT7,artist_name_en
+A0030,en,NCT 127,artist_name_en
+A0030,ja,NCT 127,artist_name_en
+A0030,zh,NCT 127,artist_name_en
+A0031,en,NCT DREAM,artist_name_en
+A0031,ja,NCT DREAM,artist_name_en
+A0031,zh,NCT DREAM,artist_name_en
+A0032,en,MONSTA X,artist_name_en
+A0032,ja,MONSTA X,artist_name_en
+A0032,zh,MONSTA X,artist_name_en
+A0033,en,BLACKPINK,artist_name_en
+A0033,ja,BLACKPINK,artist_name_en
+A0033,zh,BLACKPINK,artist_name_en
+A0034,en,CHUNG HA,artist_name_en
+A0034,ja,CHUNG HA,artist_name_en
+A0034,zh,CHUNG HA,artist_name_en
+A0035,en,WJSN,artist_name_en
+A0035,ja,WJSN,artist_name_en
+A0035,zh,WJSN,artist_name_en
+A0036,en,IZ*ONE,artist_name_en
+A0036,ja,IZ*ONE,artist_name_en
+A0036,zh,IZ*ONE,artist_name_en
+A0037,en,D.O.,artist_name_en
+A0037,ja,D.O.,artist_name_en
+A0037,zh,D.O.,artist_name_en
+A0038,en,BAEKHYUN,artist_name_en
+A0038,ja,BAEKHYUN,artist_name_en
+A0038,zh,BAEKHYUN,artist_name_en
+A0039,en,TAEYEON,artist_name_en
+A0039,ja,TAEYEON,artist_name_en
+A0039,zh,TAEYEON,artist_name_en
+A0040,en,ASTRO,artist_name_en
+A0040,ja,ASTRO,artist_name_en
+A0040,zh,ASTRO,artist_name_en
+A0041,en,Wanna One,artist_name_en
+A0041,ja,Wanna One,artist_name_en
+A0041,zh,Wanna One,artist_name_en
+A0042,en,ITZY,artist_name_en
+A0042,ja,ITZY,artist_name_en
+A0042,zh,ITZY,artist_name_en
+A0043,en,ATEEZ,artist_name_en
+A0043,ja,ATEEZ,artist_name_en
+A0043,zh,ATEEZ,artist_name_en
+A0044,en,TOMORROW X TOGETHER,artist_name_en
+A0044,ja,TOMORROW X TOGETHER,artist_name_en
+A0044,zh,TOMORROW X TOGETHER,artist_name_en
+A0045,en,Stray Kids,artist_name_en
+A0045,ja,Stray Kids,artist_name_en
+A0045,zh,Stray Kids,artist_name_en
+A0046,en,(G)I-DLE,artist_name_en
+A0046,ja,(G)I-DLE,artist_name_en
+A0046,zh,(G)I-DLE,artist_name_en
+A0047,en,IVE,artist_name_en
+A0047,ja,IVE,artist_name_en
+A0047,zh,IVE,artist_name_en
+A0048,en,aespa,artist_name_en
+A0048,ja,aespa,artist_name_en
+A0048,zh,aespa,artist_name_en
+A0049,en,NewJeans,artist_name_en
+A0049,ja,NewJeans,artist_name_en
+A0049,zh,NewJeans,artist_name_en
+A0050,en,LE SSERAFIM,artist_name_en
+A0050,ja,LE SSERAFIM,artist_name_en
+A0050,zh,LE SSERAFIM,artist_name_en
+A0051,en,ENHYPEN,artist_name_en
+A0051,ja,ENHYPEN,artist_name_en
+A0051,zh,ENHYPEN,artist_name_en
+A0052,en,NMIXX,artist_name_en
+A0052,ja,NMIXX,artist_name_en
+A0052,zh,NMIXX,artist_name_en
+A0053,en,P1Harmony,artist_name_en
+A0053,ja,P1Harmony,artist_name_en
+A0053,zh,P1Harmony,artist_name_en
+A0054,en,STAYC,artist_name_en
+A0054,ja,STAYC,artist_name_en
+A0054,zh,STAYC,artist_name_en
+A0055,en,Kep1er,artist_name_en
+A0055,ja,Kep1er,artist_name_en
+A0055,zh,Kep1er,artist_name_en
+A0056,en,TREASURE,artist_name_en
+A0056,ja,TREASURE,artist_name_en
+A0056,zh,TREASURE,artist_name_en
+A0057,en,fromis_9,artist_name_en
+A0057,ja,fromis_9,artist_name_en
+A0057,zh,fromis_9,artist_name_en
+A0058,en,CRAVITY,artist_name_en
+A0058,ja,CRAVITY,artist_name_en
+A0058,zh,CRAVITY,artist_name_en
+A0059,en,BABYMONSTER,artist_name_en
+A0059,ja,BABYMONSTER,artist_name_en
+A0059,zh,BABYMONSTER,artist_name_en
+A0060,en,KISS OF LIFE,artist_name_en
+A0060,ja,KISS OF LIFE,artist_name_en
+A0060,zh,KISS OF LIFE,artist_name_en
+A0061,en,RIIZE,artist_name_en
+A0061,ja,RIIZE,artist_name_en
+A0061,zh,RIIZE,artist_name_en
+A0062,en,ZEROBASEONE,artist_name_en
+A0062,ja,ZEROBASEONE,artist_name_en
+A0062,zh,ZEROBASEONE,artist_name_en
+A0063,en,BOYNEXTDOOR,artist_name_en
+A0063,ja,BOYNEXTDOOR,artist_name_en
+A0063,zh,BOYNEXTDOOR,artist_name_en
+A0064,en,PLAVE,artist_name_en
+A0064,ja,PLAVE,artist_name_en
+A0064,zh,PLAVE,artist_name_en
+A0065,en,ILLIT,artist_name_en
+A0065,ja,ILLIT,artist_name_en
+A0065,zh,ILLIT,artist_name_en
+A0066,en,tripleS,artist_name_en
+A0066,ja,tripleS,artist_name_en
+A0066,zh,tripleS,artist_name_en
+A0067,en,n.SSign,artist_name_en
+A0067,ja,n.SSign,artist_name_en
+A0067,zh,n.SSign,artist_name_en
+A0068,en,xikers,artist_name_en
+A0068,ja,xikers,artist_name_en
+A0068,zh,xikers,artist_name_en
+A0069,en,TEMPEST,artist_name_en
+A0069,ja,TEMPEST,artist_name_en
+A0069,zh,TEMPEST,artist_name_en
+A0070,en,IU,artist_name_en
+A0070,ja,IU,artist_name_en
+A0070,zh,IU,artist_name_en
+A0071,en,Park Hyo Shin,artist_name_en
+A0071,ja,Park Hyo Shin,artist_name_en
+A0071,zh,Park Hyo Shin,artist_name_en
+A0072,en,Kim Bum Soo,artist_name_en
+A0072,ja,Kim Bum Soo,artist_name_en
+A0072,zh,Kim Bum Soo,artist_name_en
+A0073,en,Gummy,artist_name_en
+A0073,ja,Gummy,artist_name_en
+A0073,zh,Gummy,artist_name_en
+A0074,en,Baek Ji Young,artist_name_en
+A0074,ja,Baek Ji Young,artist_name_en
+A0074,zh,Baek Ji Young,artist_name_en
+A0075,en,M.C the Max,artist_name_en
+A0075,ja,M.C the Max,artist_name_en
+A0075,zh,M.C the Max,artist_name_en
+A0076,en,Wheesung,artist_name_en
+A0076,ja,Wheesung,artist_name_en
+A0076,zh,Wheesung,artist_name_en
+A0077,en,K.Will,artist_name_en
+A0077,ja,K.Will,artist_name_en
+A0077,zh,K.Will,artist_name_en
+A0078,en,Heize,artist_name_en
+A0078,ja,Heize,artist_name_en
+A0078,zh,Heize,artist_name_en
+A0079,en,Paul Kim,artist_name_en
+A0079,ja,Paul Kim,artist_name_en
+A0079,zh,Paul Kim,artist_name_en
+A0080,en,MeloMance,artist_name_en
+A0080,ja,MeloMance,artist_name_en
+A0080,zh,MeloMance,artist_name_en
+A0081,en,10CM,artist_name_en
+A0081,ja,10CM,artist_name_en
+A0081,zh,10CM,artist_name_en
+A0082,en,Jannabi,artist_name_en
+A0082,ja,Jannabi,artist_name_en
+A0082,zh,Jannabi,artist_name_en
+A0083,en,Younha,artist_name_en
+A0083,ja,Younha,artist_name_en
+A0083,zh,Younha,artist_name_en
+A0084,en,Lee Mujin,artist_name_en
+A0084,ja,Lee Mujin,artist_name_en
+A0084,zh,Lee Mujin,artist_name_en
+A0085,en,Davichi,artist_name_en
+A0085,ja,Davichi,artist_name_en
+A0085,zh,Davichi,artist_name_en
+A0086,en,ZICO,artist_name_en
+A0086,ja,ZICO,artist_name_en
+A0086,zh,ZICO,artist_name_en
+A0087,en,Zion.T,artist_name_en
+A0087,ja,Zion.T,artist_name_en
+A0087,zh,Zion.T,artist_name_en
+A0088,en,Dynamicduo,artist_name_en
+A0088,ja,Dynamicduo,artist_name_en
+A0088,zh,Dynamicduo,artist_name_en
+A0089,en,Epik High,artist_name_en
+A0089,ja,Epik High,artist_name_en
+A0089,zh,Epik High,artist_name_en
+A0090,en,Jay Park,artist_name_en
+A0090,ja,Jay Park,artist_name_en
+A0090,zh,Jay Park,artist_name_en
+A0091,en,BIBI,artist_name_en
+A0091,ja,BIBI,artist_name_en
+A0091,zh,BIBI,artist_name_en
+A0092,en,AKMU,artist_name_en
+A0092,ja,AKMU,artist_name_en
+A0092,zh,AKMU,artist_name_en
+A0093,en,Lee Young Ji,artist_name_en
+A0093,ja,Lee Young Ji,artist_name_en
+A0093,zh,Lee Young Ji,artist_name_en
+A0162,en,SECHSKIES,artist_name_en
+A0162,ja,SECHSKIES,artist_name_en
+A0162,zh,SECHSKIES,artist_name_en
+A0163,en,Turbo,artist_name_en
+A0163,ja,Turbo,artist_name_en
+A0163,zh,Turbo,artist_name_en
+A0164,en,Koyote,artist_name_en
+A0164,ja,Koyote,artist_name_en
+A0164,zh,Koyote,artist_name_en
+A0165,en,2PM,artist_name_en
+A0165,ja,2PM,artist_name_en
+A0165,zh,2PM,artist_name_en
+A0166,en,2AM,artist_name_en
+A0166,ja,2AM,artist_name_en
+A0166,zh,2AM,artist_name_en
+A0167,en,CNBLUE,artist_name_en
+A0167,ja,CNBLUE,artist_name_en
+A0167,zh,CNBLUE,artist_name_en
+A0168,en,FTISLAND,artist_name_en
+A0168,ja,FTISLAND,artist_name_en
+A0168,zh,FTISLAND,artist_name_en
+A0169,en,TEEN TOP,artist_name_en
+A0169,ja,TEEN TOP,artist_name_en
+A0169,zh,TEEN TOP,artist_name_en
+A0170,en,ZE:A,artist_name_en
+A0170,ja,ZE:A,artist_name_en
+A0170,zh,ZE:A,artist_name_en
+A0171,en,MBLAQ,artist_name_en
+A0171,ja,MBLAQ,artist_name_en
+A0171,zh,MBLAQ,artist_name_en
+A0172,en,T-ARA,artist_name_en
+A0172,ja,T-ARA,artist_name_en
+A0172,zh,T-ARA,artist_name_en
+A0173,en,After School,artist_name_en
+A0173,ja,After School,artist_name_en
+A0173,zh,After School,artist_name_en
+A0174,en,4MINUTE,artist_name_en
+A0174,ja,4MINUTE,artist_name_en
+A0174,zh,4MINUTE,artist_name_en
+A0175,en,SECRET,artist_name_en
+A0175,ja,SECRET,artist_name_en
+A0175,zh,SECRET,artist_name_en
+A0176,en,Brown Eyed Girls,artist_name_en
+A0176,ja,Brown Eyed Girls,artist_name_en
+A0176,zh,Brown Eyed Girls,artist_name_en
+A0177,en,Girl's Day,artist_name_en
+A0177,ja,Girl's Day,artist_name_en
+A0177,zh,Girl's Day,artist_name_en
+A0178,en,AOA,artist_name_en
+A0178,ja,AOA,artist_name_en
+A0178,zh,AOA,artist_name_en
+A0179,en,Apink,artist_name_en
+A0179,ja,Apink,artist_name_en
+A0179,zh,Apink,artist_name_en
+A0180,en,EXID,artist_name_en
+A0180,ja,EXID,artist_name_en
+A0180,zh,EXID,artist_name_en
+A0181,en,BTOB,artist_name_en
+A0181,ja,BTOB,artist_name_en
+A0181,zh,BTOB,artist_name_en
+A0182,en,VIXX,artist_name_en
+A0182,ja,VIXX,artist_name_en
+A0182,zh,VIXX,artist_name_en
+A0183,en,WINNER,artist_name_en
+A0183,ja,WINNER,artist_name_en
+A0183,zh,WINNER,artist_name_en
+A0184,en,iKON,artist_name_en
+A0184,ja,iKON,artist_name_en
+A0184,zh,iKON,artist_name_en
+A0185,en,NU'EST,artist_name_en
+A0185,ja,NU'EST,artist_name_en
+A0185,zh,NU'EST,artist_name_en
+A0186,en,PENTAGON,artist_name_en
+A0186,ja,PENTAGON,artist_name_en
+A0186,zh,PENTAGON,artist_name_en
+A0187,en,THE BOYZ,artist_name_en
+A0187,ja,THE BOYZ,artist_name_en
+A0187,zh,THE BOYZ,artist_name_en
+A0188,en,Golden Child,artist_name_en
+A0188,ja,Golden Child,artist_name_en
+A0188,zh,Golden Child,artist_name_en
+A0189,en,OH MY GIRL,artist_name_en
+A0189,ja,OH MY GIRL,artist_name_en
+A0189,zh,OH MY GIRL,artist_name_en
+A0190,en,Lovelyz,artist_name_en
+A0190,ja,Lovelyz,artist_name_en
+A0190,zh,Lovelyz,artist_name_en
+A0191,en,Bolbbalgan4,artist_name_en
+A0191,ja,Bolbbalgan4,artist_name_en
+A0191,zh,Bolbbalgan4,artist_name_en
+A0192,en,MOMOLAND,artist_name_en
+A0192,ja,MOMOLAND,artist_name_en
+A0192,zh,MOMOLAND,artist_name_en
+A0193,en,LOONA,artist_name_en
+A0193,ja,LOONA,artist_name_en
+A0193,zh,LOONA,artist_name_en
+A0194,en,Billlie,artist_name_en
+A0194,ja,Billlie,artist_name_en
+A0194,zh,Billlie,artist_name_en
+A0195,en,NiziU,artist_name_en
+A0195,ja,NiziU,artist_name_en
+A0195,zh,NiziU,artist_name_en
+A0196,en,H1-KEY,artist_name_en
+A0196,ja,H1-KEY,artist_name_en
+A0196,zh,H1-KEY,artist_name_en
+A0197,en,Weeekly,artist_name_en
+A0197,ja,Weeekly,artist_name_en
+A0197,zh,Weeekly,artist_name_en
+A0198,en,QWER,artist_name_en
+A0198,ja,QWER,artist_name_en
+A0198,zh,QWER,artist_name_en
+A0199,en,izna,artist_name_en
+A0199,ja,izna,artist_name_en
+A0199,zh,izna,artist_name_en
+A0200,en,KATSEYE,artist_name_en
+A0200,ja,KATSEYE,artist_name_en
+A0200,zh,KATSEYE,artist_name_en
+A0201,en,ARTMS,artist_name_en
+A0201,ja,ARTMS,artist_name_en
+A0201,zh,ARTMS,artist_name_en
+A0094,en,AILEE,artist_name_en
+A0094,ja,AILEE,artist_name_en
+A0094,zh,AILEE,artist_name_en
+A0095,en,YOON MIRAE,artist_name_en
+A0095,ja,YOON MIRAE,artist_name_en
+A0095,zh,YOON MIRAE,artist_name_en
+A0097,en,Sung Si Kyung,artist_name_en
+A0097,ja,Sung Si Kyung,artist_name_en
+A0097,zh,Sung Si Kyung,artist_name_en
+A0098,en,Lyn,artist_name_en
+A0098,ja,Lyn,artist_name_en
+A0098,zh,Lyn,artist_name_en
+A0103,en,Ahn Ye Eun,artist_name_en
+A0103,ja,Ahn Ye Eun,artist_name_en
+A0103,zh,Ahn Ye Eun,artist_name_en
+A0104,en,Crush,artist_name_en
+A0104,ja,Crush,artist_name_en
+A0104,zh,Crush,artist_name_en
+A0112,en,Hwang Sang Jun,artist_name_en
+A0112,ja,Hwang Sang Jun,artist_name_en
+A0112,zh,Hwang Sang Jun,artist_name_en
+A0113,en,Janet Suhh,artist_name
+A0113,ja,Janet Suhh,artist_name
+A0113,zh,Janet Suhh,artist_name
+A0116,en,Mad Clown,artist_name_en
+A0116,ja,Mad Clown,artist_name_en
+A0116,zh,Mad Clown,artist_name_en
+A0117,en,Mowg,artist_name_en
+A0117,ja,Mowg,artist_name_en
+A0117,zh,Mowg,artist_name_en
+A0121,en,Sondia,artist_name_en
+A0121,ja,Sondia,artist_name_en
+A0121,zh,Sondia,artist_name_en
+A0122,en,tearliner,artist_name_en
+A0122,ja,tearliner,artist_name_en
+A0122,zh,tearliner,artist_name_en
+A0123,en,WENDY,artist_name_en
+A0123,ja,WENDY,artist_name_en
+A0123,zh,WENDY,artist_name_en
+A0124,en,Gaho,artist_name_en
+A0124,ja,Gaho,artist_name_en
+A0124,zh,Gaho,artist_name_en
+A0126,en,Kim Dong Ryul,artist_name_en
+A0126,ja,Kim Dong Ryul,artist_name_en
+A0126,zh,Kim Dong Ryul,artist_name_en
+A0128,en,KIM JAE HWAN,artist_name_en
+A0128,ja,KIM JAE HWAN,artist_name_en
+A0128,zh,KIM JAE HWAN,artist_name_en
+A0130,en,Kim Feel,artist_name_en
+A0130,ja,Kim Feel,artist_name_en
+A0130,zh,Kim Feel,artist_name_en
+A0131,en,Kim Haewon,artist_name_en
+A0131,ja,Kim Haewon,artist_name_en
+A0131,zh,Kim Haewon,artist_name_en
+A0139,en,OHHYUK,artist_name_en
+A0139,ja,OHHYUK,artist_name_en
+A0139,zh,OHHYUK,artist_name_en
+A0140,en,Byeong Woo Lee,artist_name_en
+A0140,ja,Byeong Woo Lee,artist_name_en
+A0140,zh,Byeong Woo Lee,artist_name_en
+A0142,en,Lee Juck,artist_name_en
+A0142,ja,Lee Juck,artist_name_en
+A0142,zh,Lee Juck,artist_name_en
+A0146,en,Lim Young Woong,artist_name_en
+A0146,ja,Lim Young Woong,artist_name_en
+A0146,zh,Lim Young Woong,artist_name_en
+A0147,en,Jang Young-gyu,artist_name_en
+A0147,ja,Jang Young-gyu,artist_name_en
+A0147,zh,Jang Young-gyu,artist_name_en
+A0148,en,JEONG SEWOON,artist_name_en
+A0148,ja,JEONG SEWOON,artist_name_en
+A0148,zh,JEONG SEWOON,artist_name_en
+A0149,en,Jung Seung Hwan,artist_name_en
+A0149,ja,Jung Seung Hwan,artist_name_en
+A0149,zh,Jung Seung Hwan,artist_name_en
+A0151,en,Jung Jae Il,artist_name_en
+A0151,ja,Jung Jae Il,artist_name_en
+A0151,zh,Jung Jae Il,artist_name_en
+A0152,en,Jung Hoon Hee,artist_name_en
+A0152,ja,Jung Hoon Hee,artist_name_en
+A0152,zh,Jung Hoon Hee,artist_name_en
+A0154,en,Jo Yeong-wook,artist_name_en
+A0154,ja,Jo Yeong-wook,artist_name_en
+A0154,zh,Jo Yeong-wook,artist_name_en
+A0158,en,Ha Hyun Woo,artist_name_en
+A0158,ja,Ha Hyun Woo,artist_name_en
+A0158,zh,Ha Hyun Woo,artist_name_en
+A0159,en,Han Hee Jung,artist_name_en
+A0159,ja,Han Hee Jung,artist_name_en
+A0159,zh,Han Hee Jung,artist_name_en
+A0202,en,SAya,artist_name_en
+A0202,ja,SAya,artist_name_en
+A0202,zh,SAya,artist_name_en
+A0203,en,Yuju,artist_name_en
+A0203,ja,Yuju,artist_name_en
+A0203,zh,Yuju,artist_name_en
+A0204,en,"Car, the garden",artist_name_en
+A0204,ja,"Car, the garden",artist_name_en
+A0204,zh,"Car, the garden",artist_name_en
+A0205,en,Sunjae,artist_name_en
+A0205,ja,Sunjae,artist_name_en
+A0205,zh,Sunjae,artist_name_en
+A0206,en,CHA NI,artist_name_en
+A0206,ja,CHA NI,artist_name_en
+A0206,zh,CHA NI,artist_name_en
+A0208,en,KLANG,artist_name_en
+A0208,ja,KLANG,artist_name_en
+A0208,zh,KLANG,artist_name_en
+A0209,en,MZ,artist_name_en
+A0209,ja,MZ,artist_name_en
+A0209,zh,MZ,artist_name_en
+A0211,en,YONGZOO,artist_name_en
+A0211,ja,YONGZOO,artist_name_en
+A0211,zh,YONGZOO,artist_name_en
+A0214,en,KIM MIN SEUNG,artist_name_en
+A0214,ja,KIM MIN SEUNG,artist_name_en
+A0214,zh,KIM MIN SEUNG,artist_name_en
+A0215,en,Zia,artist_name_en
+A0215,ja,Zia,artist_name_en
+A0215,zh,Zia,artist_name_en
+A0216,en,Kihyun,artist_name_en
+A0216,ja,Kihyun,artist_name_en
+A0216,zh,Kihyun,artist_name_en
+A0217,en,SoYou & BrotherSu,artist_name_en
+A0217,ja,SoYou & BrotherSu,artist_name_en
+A0217,zh,SoYou & BrotherSu,artist_name_en
+A0218,en,CHOI SIWON,artist_name_en
+A0218,ja,CHOI SIWON,artist_name_en
+A0218,zh,CHOI SIWON,artist_name_en
+A0219,en,Kim Jong Wan,artist_name_en
+A0219,ja,Kim Jong Wan,artist_name_en
+A0219,zh,Kim Jong Wan,artist_name_en
+A0220,en,J.MEE,artist_name_en
+A0220,ja,J.MEE,artist_name_en
+A0220,zh,J.MEE,artist_name_en
+A0221,en,Standing Egg,artist_name_en
+A0221,ja,Standing Egg,artist_name_en
+A0221,zh,Standing Egg,artist_name_en
+A0222,en,Lee Hae In,artist_name_en
+A0222,ja,Lee Hae In,artist_name_en
+A0222,zh,Lee Hae In,artist_name_en
+A0223,en,sunwoojunga,artist_name_en
+A0223,ja,sunwoojunga,artist_name_en
+A0223,zh,sunwoojunga,artist_name_en
+A0224,en,O3ohn,artist_name_en
+A0224,ja,O3ohn,artist_name_en
+A0224,zh,O3ohn,artist_name_en
+A0225,en,Wonstein,artist_name_en
+A0225,ja,Wonstein,artist_name_en
+A0225,zh,Wonstein,artist_name_en
+A0226,en,Suzy,artist_name_en
+A0226,ja,Suzy,artist_name_en
+A0226,zh,Suzy,artist_name_en
+A0227,en,Sung Hoon,artist_name_en
+A0227,ja,Sung Hoon,artist_name_en
+A0227,zh,Sung Hoon,artist_name_en
+A0228,en,Stella Jang,artist_name_en
+A0228,ja,Stella Jang,artist_name_en
+A0228,zh,Stella Jang,artist_name_en
+A0229,en,Kim Yeon Ji,artist_name_en
+A0229,ja,Kim Yeon Ji,artist_name_en
+A0229,zh,Kim Yeon Ji,artist_name_en
+A0230,en,DamSoNe GongBang,artist_name_en
+A0230,ja,DamSoNe GongBang,artist_name_en
+A0230,zh,DamSoNe GongBang,artist_name_en
+A0231,en,JUNIEL,artist_name_en
+A0231,ja,JUNIEL,artist_name_en
+A0231,zh,JUNIEL,artist_name_en
+A0232,en,Lee Tae Hyun,artist_name_en
+A0232,ja,Lee Tae Hyun,artist_name_en
+A0232,zh,Lee Tae Hyun,artist_name_en
+A0233,en,Park Eun Ji,artist_name_en
+A0233,ja,Park Eun Ji,artist_name_en
+A0233,zh,Park Eun Ji,artist_name_en
+A0234,en,Lee A Ram,artist_name_en
+A0234,ja,Lee A Ram,artist_name_en
+A0234,zh,Lee A Ram,artist_name_en
+A0235,en,Vincent Blue,artist_name_en
+A0235,ja,Vincent Blue,artist_name_en
+A0235,zh,Vincent Blue,artist_name_en
+A0236,en,Kim So Yeon,artist_name
+A0236,ja,Kim So Yeon,artist_name
+A0236,zh,Kim So Yeon,artist_name
+A0237,en,Kelley McRae,artist_name_en
+A0237,ja,Kelley McRae,artist_name_en
+A0237,zh,Kelley McRae,artist_name_en
+A0238,en,Kassy,artist_name_en
+A0238,ja,Kassy,artist_name_en
+A0238,zh,Kassy,artist_name_en
+A0239,en,CHEEZE,artist_name_en
+A0239,ja,CHEEZE,artist_name_en
+A0239,zh,CHEEZE,artist_name_en
+A0240,en,Choi Yu Ree,artist_name_en
+A0240,ja,Choi Yu Ree,artist_name_en
+A0240,zh,Choi Yu Ree,artist_name_en
+A0241,en,Kim Yo Han,artist_name_en
+A0241,ja,Kim Yo Han,artist_name_en
+A0241,zh,Kim Yo Han,artist_name_en
+A0242,en,SinB,artist_name_en
+A0242,ja,SinB,artist_name_en
+A0242,zh,SinB,artist_name_en
+A0243,en,Ha Hyun Sang,artist_name_en
+A0243,ja,Ha Hyun Sang,artist_name_en
+A0243,zh,Ha Hyun Sang,artist_name_en
+A0244,en,LIM KIM,artist_name_en
+A0244,ja,LIM KIM,artist_name_en
+A0244,zh,LIM KIM,artist_name_en
+A0245,en,KIM WOOJIN,artist_name_en
+A0245,ja,KIM WOOJIN,artist_name_en
+A0245,zh,KIM WOOJIN,artist_name_en
+A0246,en,Punch,artist_name_en
+A0246,ja,Punch,artist_name_en
+A0246,zh,Punch,artist_name_en
+A0247,en,DOKO,artist_name_en
+A0247,ja,DOKO,artist_name_en
+A0247,zh,DOKO,artist_name_en
+A0248,en,LIM YEON,artist_name_en
+A0248,ja,LIM YEON,artist_name_en
+A0248,zh,LIM YEON,artist_name_en
+A0249,en,Shin Yong Jae,artist_name_en
+A0249,ja,Shin Yong Jae,artist_name_en
+A0249,zh,Shin Yong Jae,artist_name_en
+A0251,en,Joe Layne,artist_name_en
+A0251,ja,Joe Layne,artist_name_en
+A0251,zh,Joe Layne,artist_name_en
+A0252,en,Isaac Hong,artist_name_en
+A0252,ja,Isaac Hong,artist_name_en
+A0252,zh,Isaac Hong,artist_name_en
+A0253,en,Jemma,artist_name_en
+A0253,ja,Jemma,artist_name_en
+A0253,zh,Jemma,artist_name_en
+A0254,en,CHOI SANG YEOP & Jo Eun Ae,artist_name_en
+A0254,ja,CHOI SANG YEOP & Jo Eun Ae,artist_name_en
+A0254,zh,CHOI SANG YEOP & Jo Eun Ae,artist_name_en
+A0255,en,SE O,artist_name_en
+A0255,ja,SE O,artist_name_en
+A0255,zh,SE O,artist_name_en
+A0256,en,Keeyo,artist_name_en
+A0256,ja,Keeyo,artist_name_en
+A0256,zh,Keeyo,artist_name_en
+A0257,en,Jo Eun Ae,artist_name_en
+A0257,ja,Jo Eun Ae,artist_name_en
+A0257,zh,Jo Eun Ae,artist_name_en
+A0258,en,Lee Chan Sol,artist_name_en
+A0258,ja,Lee Chan Sol,artist_name_en
+A0258,zh,Lee Chan Sol,artist_name_en
+A0259,en,Elaine,artist_name_en
+A0259,ja,Elaine,artist_name_en
+A0259,zh,Elaine,artist_name_en
+A0260,en,I'll,artist_name_en
+A0260,ja,I'll,artist_name_en
+A0260,zh,I'll,artist_name_en
+A0261,en,Baek A Yeon,artist_name_en
+A0261,ja,Baek A Yeon,artist_name_en
+A0261,zh,Baek A Yeon,artist_name_en
+A0262,en,Lee Ju Hyuk,artist_name_en
+A0262,ja,Lee Ju Hyuk,artist_name_en
+A0262,zh,Lee Ju Hyuk,artist_name_en
+A0263,en,SHOWNU,artist_name_en
+A0263,ja,SHOWNU,artist_name_en
+A0263,zh,SHOWNU,artist_name_en
+A0264,en,Yang Da Il,artist_name_en
+A0264,ja,Yang Da Il,artist_name_en
+A0264,zh,Yang Da Il,artist_name_en
+A0265,en,Hong Dae Sung,artist_name_en
+A0265,ja,Hong Dae Sung,artist_name_en
+A0265,zh,Hong Dae Sung,artist_name_en
+A0266,en,NORAZO,artist_name_en
+A0266,ja,NORAZO,artist_name_en
+A0266,zh,NORAZO,artist_name_en
+A0267,en,Hanbyul Jang,artist_name_en
+A0267,ja,Hanbyul Jang,artist_name_en
+A0267,zh,Hanbyul Jang,artist_name_en
+A0268,en,Jo Hyun Ah,artist_name_en
+A0268,ja,Jo Hyun Ah,artist_name_en
+A0268,zh,Jo Hyun Ah,artist_name_en
+A0269,en,DINDIN,artist_name_en
+A0269,ja,DINDIN,artist_name_en
+A0269,zh,DINDIN,artist_name_en
+A0270,en,Kim Young Geun,artist_name_en
+A0270,ja,Kim Young Geun,artist_name_en
+A0270,zh,Kim Young Geun,artist_name_en
+A0271,en,HEN,artist_name_en
+A0271,ja,HEN,artist_name_en
+A0271,zh,HEN,artist_name_en
+A0272,en,Sohyang,artist_name_en
+A0272,ja,Sohyang,artist_name_en
+A0272,zh,Sohyang,artist_name_en
+A0273,en,Parc Jae Jung,artist_name_en
+A0273,ja,Parc Jae Jung,artist_name_en
+A0273,zh,Parc Jae Jung,artist_name_en
+A0274,en,G.NA,artist_name_en
+A0274,ja,G.NA,artist_name_en
+A0274,zh,G.NA,artist_name_en
+A0275,en,Kim Hyun Joong,artist_name_en
+A0275,ja,Kim Hyun Joong,artist_name_en
+A0275,zh,Kim Hyun Joong,artist_name_en
+A0276,en,So-U,artist_name_en
+A0276,ja,So-U,artist_name_en
+A0276,zh,So-U,artist_name_en
+A0279,en,Junggigo,artist_name_en
+A0279,ja,Junggigo,artist_name_en
+A0279,zh,Junggigo,artist_name_en
+A0280,en,Lel,artist_name_en
+A0280,ja,Lel,artist_name_en
+A0280,zh,Lel,artist_name_en
+A0281,en,Afternight Project,artist_name_en
+A0281,ja,Afternight Project,artist_name_en
+A0281,zh,Afternight Project,artist_name_en
+A0282,en,Crayon Pop,artist_name_en
+A0282,ja,Crayon Pop,artist_name_en
+A0282,zh,Crayon Pop,artist_name_en
+A0283,en,unofficialboyy,artist_name_en
+A0283,ja,unofficialboyy,artist_name_en
+A0283,zh,unofficialboyy,artist_name_en
+A0284,en,Meego,artist_name_en
+A0284,ja,Meego,artist_name_en
+A0284,zh,Meego,artist_name_en
+A0287,en,JONGHYUN,artist_name_en
+A0287,ja,JONGHYUN,artist_name_en
+A0287,zh,JONGHYUN,artist_name_en
+A0288,en,Kim Tae Woo & BEN,artist_name_en
+A0288,ja,Kim Tae Woo & BEN,artist_name_en
+A0288,zh,Kim Tae Woo & BEN,artist_name_en
+A0289,en,MIIII,artist_name_en
+A0289,ja,MIIII,artist_name_en
+A0289,zh,MIIII,artist_name_en
+A0290,en,Tei,artist_name_en
+A0290,ja,Tei,artist_name_en
+A0290,zh,Tei,artist_name_en
+A0291,en,Kei,artist_name_en
+A0291,ja,Kei,artist_name_en
+A0291,zh,Kei,artist_name_en
+A0292,en,CHEN,artist_name_en
+A0292,ja,CHEN,artist_name_en
+A0292,zh,CHEN,artist_name_en
+A0293,en,J Rabbit,artist_name_en
+A0293,ja,J Rabbit,artist_name_en
+A0293,zh,J Rabbit,artist_name_en
+A0294,en,SEORYOUNG & LENA,artist_name_en
+A0294,ja,SEORYOUNG & LENA,artist_name_en
+A0294,zh,SEORYOUNG & LENA,artist_name_en
+A0295,en,JUSTHIS,artist_name_en
+A0295,ja,JUSTHIS,artist_name_en
+A0295,zh,JUSTHIS,artist_name_en
+A0300,en,Sojung,artist_name_en
+A0300,ja,Sojung,artist_name_en
+A0300,zh,Sojung,artist_name_en
+A0301,en,HORIM,artist_name_en
+A0301,ja,HORIM,artist_name_en
+A0301,zh,HORIM,artist_name_en
+A0302,en,GIRIBOY,artist_name_en
+A0302,ja,GIRIBOY,artist_name_en
+A0302,zh,GIRIBOY,artist_name_en
+A0303,en,leein,artist_name_en
+A0303,ja,leein,artist_name_en
+A0303,zh,leein,artist_name_en
+A0304,en,Marvin,artist_name_en
+A0304,ja,Marvin,artist_name_en
+A0304,zh,Marvin,artist_name_en
+A0305,en,Kim Hee Won,artist_name_en
+A0305,ja,Kim Hee Won,artist_name_en
+A0305,zh,Kim Hee Won,artist_name_en
+A0306,en,Je Hwi,artist_name_en
+A0306,ja,Je Hwi,artist_name_en
+A0306,zh,Je Hwi,artist_name_en
+A0307,en,Jamie Miller,artist_name_en
+A0307,ja,Jamie Miller,artist_name_en
+A0307,zh,Jamie Miller,artist_name_en
+A0308,en,Kevin Oh,artist_name_en
+A0308,ja,Kevin Oh,artist_name_en
+A0308,zh,Kevin Oh,artist_name_en
+A0309,en,SUHO,artist_name_en
+A0309,ja,SUHO,artist_name_en
+A0309,zh,SUHO,artist_name_en
+A0310,en,Baek A,artist_name_en
+A0310,ja,Baek A,artist_name_en
+A0310,zh,Baek A,artist_name_en
+A0311,en,CHOE JEONG IN,artist_name_en
+A0311,ja,CHOE JEONG IN,artist_name_en
+A0311,zh,CHOE JEONG IN,artist_name_en
+A0312,en,GSoul,artist_name_en
+A0312,ja,GSoul,artist_name_en
+A0312,zh,GSoul,artist_name_en
+A0313,en,Hoody,artist_name_en
+A0313,ja,Hoody,artist_name_en
+A0313,zh,Hoody,artist_name_en
+A0314,en,20 Years of Age,artist_name_en
+A0314,ja,20 Years of Age,artist_name_en
+A0314,zh,20 Years of Age,artist_name_en
+A0316,en,Bobby Kim,artist_name_en
+A0316,ja,Bobby Kim,artist_name_en
+A0316,zh,Bobby Kim,artist_name_en
+A0317,en,Lee Ki Chan,artist_name_en
+A0317,ja,Lee Ki Chan,artist_name_en
+A0317,zh,Lee Ki Chan,artist_name_en
+A0318,en,Han Seo Yoon,artist_name_en
+A0318,ja,Han Seo Yoon,artist_name_en
+A0318,zh,Han Seo Yoon,artist_name_en
+A0319,en,G.O,artist_name_en
+A0319,ja,G.O,artist_name_en
+A0319,zh,G.O,artist_name_en
+A0320,en,Minah,artist_name_en
+A0320,ja,Minah,artist_name_en
+A0320,zh,Minah,artist_name_en
+A0321,en,LIM HYUNSIK,artist_name_en
+A0321,ja,LIM HYUNSIK,artist_name_en
+A0321,zh,LIM HYUNSIK,artist_name_en
+A0322,en,SURAN,artist_name_en
+A0322,ja,SURAN,artist_name_en
+A0322,zh,SURAN,artist_name_en
+A0323,en,Jae Yeon,artist_name_en
+A0323,ja,Jae Yeon,artist_name_en
+A0323,zh,Jae Yeon,artist_name_en
+A0324,en,Whee In,artist_name_en
+A0324,ja,Whee In,artist_name_en
+A0324,zh,Whee In,artist_name_en
+A0325,en,The Melody,artist_name_en
+A0325,ja,The Melody,artist_name_en
+A0325,zh,The Melody,artist_name_en
+A0326,en,As One,artist_name_en
+A0326,ja,As One,artist_name_en
+A0326,zh,As One,artist_name_en
+A0327,en,Humming Urban Stereo,artist_name_en
+A0327,ja,Humming Urban Stereo,artist_name_en
+A0327,zh,Humming Urban Stereo,artist_name_en
+A0329,en,J.DON,artist_name_en
+A0329,ja,J.DON,artist_name_en
+A0329,zh,J.DON,artist_name_en
+A0330,en,An da eun,artist_name_en
+A0330,ja,An da eun,artist_name_en
+A0330,zh,An da eun,artist_name_en
+A0331,en,Yoo Hwe Seung,artist_name_en
+A0331,ja,Yoo Hwe Seung,artist_name_en
+A0331,zh,Yoo Hwe Seung,artist_name_en
+A0332,en,BEN,artist_name_en
+A0332,ja,BEN,artist_name_en
+A0332,zh,BEN,artist_name_en
+A0333,en,HUI,artist_name_en
+A0333,ja,HUI,artist_name_en
+A0333,zh,HUI,artist_name_en
+A0335,en,KEN,artist_name_en
+A0335,ja,KEN,artist_name_en
+A0335,zh,KEN,artist_name_en
+A0336,en,Jung Dong Ha,artist_name_en
+A0336,ja,Jung Dong Ha,artist_name_en
+A0336,zh,Jung Dong Ha,artist_name_en
+A0337,en,Nakta Choi,artist_name_en
+A0337,ja,Nakta Choi,artist_name_en
+A0337,zh,Nakta Choi,artist_name_en
+A0338,en,Solji,artist_name_en
+A0338,ja,Solji,artist_name_en
+A0338,zh,Solji,artist_name_en
+A0339,en,HAN & Primary,artist_name_en
+A0339,ja,HAN & Primary,artist_name_en
+A0339,zh,HAN & Primary,artist_name_en
+A0340,en,Kriz & Primary,artist_name_en
+A0340,ja,Kriz & Primary,artist_name_en
+A0340,zh,Kriz & Primary,artist_name_en
+A0341,en,WABLE,artist_name_en
+A0341,ja,WABLE,artist_name_en
+A0341,zh,WABLE,artist_name_en
+A0342,en,Seo Hyun Jin & Yu Seung Woo,artist_name_en
+A0342,ja,Seo Hyun Jin & Yu Seung Woo,artist_name_en
+A0342,zh,Seo Hyun Jin & Yu Seung Woo,artist_name_en
+A0343,en,Roy Kim,artist_name_en
+A0343,ja,Roy Kim,artist_name_en
+A0343,zh,Roy Kim,artist_name_en
+A0344,en,Lee Moon Sae,artist_name_en
+A0344,ja,Lee Moon Sae,artist_name_en
+A0344,zh,Lee Moon Sae,artist_name_en
+A0345,en,CHAI,artist_name_en
+A0345,ja,CHAI,artist_name_en
+A0345,zh,CHAI,artist_name_en
+A0346,en,Huh Gak,artist_name_en
+A0346,ja,Huh Gak,artist_name_en
+A0346,zh,Huh Gak,artist_name_en
+A0347,en,O.WHEN,artist_name_en
+A0347,ja,O.WHEN,artist_name_en
+A0347,zh,O.WHEN,artist_name_en
+A0348,en,Fromm,artist_name_en
+A0348,ja,Fromm,artist_name_en
+A0348,zh,Fromm,artist_name_en
+A0349,en,Safira.K,artist_name_en
+A0349,ja,Safira.K,artist_name_en
+A0349,zh,Safira.K,artist_name_en
+A0350,en,INNI,artist_name_en
+A0350,ja,INNI,artist_name_en
+A0350,zh,INNI,artist_name_en
+A0351,en,Kim Tae Seong & CHOE JEONG IN,artist_name_en
+A0351,ja,Kim Tae Seong & CHOE JEONG IN,artist_name_en
+A0351,zh,Kim Tae Seong & CHOE JEONG IN,artist_name_en
+A0352,en,DOYOUNG,artist_name_en
+A0352,ja,DOYOUNG,artist_name_en
+A0352,zh,DOYOUNG,artist_name_en
+A0353,en,Kim Youngwoo,artist_name_en
+A0353,ja,Kim Youngwoo,artist_name_en
+A0353,zh,Kim Youngwoo,artist_name_en
+A0354,en,Seo Dahyun,artist_name_en
+A0354,ja,Seo Dahyun,artist_name_en
+A0354,zh,Seo Dahyun,artist_name_en
+A0355,en,LA POEM,artist_name_en
+A0355,ja,LA POEM,artist_name_en
+A0355,zh,LA POEM,artist_name_en
+A0356,en,Park Won,artist_name_en
+A0356,ja,Park Won,artist_name_en
+A0356,zh,Park Won,artist_name_en
+A0357,en,Yang Jeong Hoon,artist_name_en
+A0357,ja,Yang Jeong Hoon,artist_name_en
+A0357,zh,Yang Jeong Hoon,artist_name_en
+A0358,en,JAEMAN,artist_name_en
+A0358,ja,JAEMAN,artist_name_en
+A0358,zh,JAEMAN,artist_name_en
+A0359,en,Seo Gi,artist_name_en
+A0359,ja,Seo Gi,artist_name_en
+A0359,zh,Seo Gi,artist_name_en
+A0360,en,Noel,artist_name_en
+A0360,ja,Noel,artist_name_en
+A0360,zh,Noel,artist_name_en
+A0361,en,Park Ji Woo,artist_name_en
+A0361,ja,Park Ji Woo,artist_name_en
+A0361,zh,Park Ji Woo,artist_name_en
+A0362,en,JUNHA PARK,artist_name_en
+A0362,ja,JUNHA PARK,artist_name_en
+A0362,zh,JUNHA PARK,artist_name_en
+A0363,en,RIO,artist_name_en
+A0363,ja,RIO,artist_name_en
+A0363,zh,RIO,artist_name_en
+A0364,en,SAM KIM,artist_name_en
+A0364,ja,SAM KIM,artist_name_en
+A0364,zh,SAM KIM,artist_name_en
+A0365,en,JUKJAE,artist_name_en
+A0365,ja,JUKJAE,artist_name_en
+A0365,zh,JUKJAE,artist_name_en
+A0366,en,Tim Ribchester,artist_name_en
+A0366,ja,Tim Ribchester,artist_name_en
+A0366,zh,Tim Ribchester,artist_name_en
+A0367,en,Kim Taeri,artist_name_en
+A0367,ja,Kim Taeri,artist_name_en
+A0367,zh,Kim Taeri,artist_name_en
+A0368,en,GAIN & MINSEO,artist_name_en
+A0368,ja,GAIN & MINSEO,artist_name_en
+A0368,zh,GAIN & MINSEO,artist_name_en
+A0369,en,Raon,artist_name_en
+A0369,ja,Raon,artist_name_en
+A0369,zh,Raon,artist_name_en
+A0371,en,Nam In Su,artist_name_en
+A0371,ja,Nam In Su,artist_name_en
+A0371,zh,Nam In Su,artist_name_en
+A0373,en,Kim Chang Wan,artist_name_en
+A0373,ja,Kim Chang Wan,artist_name_en
+A0373,zh,Kim Chang Wan,artist_name_en
+A0375,en,Baettaragi,artist_name_en
+A0375,ja,Baettaragi,artist_name_en
+A0375,zh,Baettaragi,artist_name_en
+A0376,en,Jawan Koo,artist_name_en
+A0376,ja,Jawan Koo,artist_name_en
+A0376,zh,Jawan Koo,artist_name_en
+A0377,en,Hot Potato,artist_name_en
+A0377,ja,Hot Potato,artist_name_en
+A0377,zh,Hot Potato,artist_name_en
+A0378,en,Kim Hong Jip,artist_name_en
+A0378,ja,Kim Hong Jip,artist_name_en
+A0378,zh,Kim Hong Jip,artist_name_en
+A0379,en,Shin Seung Hun,artist_name_en
+A0379,ja,Shin Seung Hun,artist_name_en
+A0379,zh,Shin Seung Hun,artist_name_en
+A0381,en,Johan Kim,artist_name_en
+A0381,ja,Johan Kim,artist_name_en
+A0381,zh,Johan Kim,artist_name_en
+A0382,en,Bang Jun Seok,artist_name_en
+A0382,ja,Bang Jun Seok,artist_name_en
+A0382,zh,Bang Jun Seok,artist_name_en
+A0383,en,Five Sense,artist_name_en
+A0383,ja,Five Sense,artist_name_en
+A0383,zh,Five Sense,artist_name_en
+A0384,en,Mok Young Jin,artist_name_en
+A0384,ja,Mok Young Jin,artist_name_en
+A0384,zh,Mok Young Jin,artist_name_en
+A0386,en,MINJOO CHAI,artist_name_en
+A0386,ja,MINJOO CHAI,artist_name_en
+A0386,zh,MINJOO CHAI,artist_name_en
+A0390,en,KIM JI AE,artist_name_en
+A0390,ja,KIM JI AE,artist_name_en
+A0390,zh,KIM JI AE,artist_name_en
+A0392,en,HONG JIN YOUNG,artist_name_en
+A0392,ja,HONG JIN YOUNG,artist_name_en
+A0392,zh,HONG JIN YOUNG,artist_name_en
+A0393,en,Loveholic,artist_name_en
+A0393,ja,Loveholic,artist_name_en
+A0393,zh,Loveholic,artist_name_en
+A0394,en,Kim Hyung Joong,artist_name_en
+A0394,ja,Kim Hyung Joong,artist_name_en
+A0394,zh,Kim Hyung Joong,artist_name_en
+A0395,en,Youme,artist_name_en
+A0395,ja,Youme,artist_name_en
+A0395,zh,Youme,artist_name_en
+A0396,en,JAMIE,artist_name_en
+A0396,ja,JAMIE,artist_name_en
+A0396,zh,JAMIE,artist_name_en
+A0398,en,L,artist_name_en
+A0398,ja,L,artist_name_en
+A0398,zh,L,artist_name_en
+A0399,en,KIM SUN,artist_name_en
+A0399,ja,KIM SUN,artist_name_en
+A0399,zh,KIM SUN,artist_name_en
+A0400,en,Byung Hoon Lee,artist_name_en
+A0400,ja,Byung Hoon Lee,artist_name_en
+A0400,zh,Byung Hoon Lee,artist_name_en
+A0401,en,JEONG JUNG YEOP,artist_name_en
+A0401,ja,JEONG JUNG YEOP,artist_name_en
+A0401,zh,JEONG JUNG YEOP,artist_name_en
+A0402,en,HA SUNG WOON,artist_name_en
+A0402,ja,HA SUNG WOON,artist_name_en
+A0402,zh,HA SUNG WOON,artist_name_en
+A0403,en,HYOJIN,artist_name_en
+A0403,ja,HYOJIN,artist_name_en
+A0403,zh,HYOJIN,artist_name_en
+A0404,en,CHA Eun-woo,artist_name_en
+A0404,ja,CHA Eun-woo,artist_name_en
+A0404,zh,CHA Eun-woo,artist_name_en
+A0405,en,Park Seojun,artist_name_en
+A0405,ja,Park Seojun,artist_name_en
+A0405,zh,Park Seojun,artist_name_en
+A0406,en,Lee Jin Ah,artist_name_en
+A0406,ja,Lee Jin Ah,artist_name_en
+A0406,zh,Lee Jin Ah,artist_name_en
+A0407,en,An Hyun Jung,artist_name_en
+A0407,ja,An Hyun Jung,artist_name_en
+A0407,zh,An Hyun Jung,artist_name_en
+A0408,en,Park Eunbin,artist_name_en
+A0408,ja,Park Eunbin,artist_name_en
+A0408,zh,Park Eunbin,artist_name_en
+A0409,en,Maytree,artist_name_en
+A0409,ja,Maytree,artist_name_en
+A0409,zh,Maytree,artist_name_en
+A0410,en,The Hidden,artist_name_en
+A0410,ja,The Hidden,artist_name_en
+A0410,zh,The Hidden,artist_name_en
+A0411,en,SANDEUL,artist_name_en
+A0411,ja,SANDEUL,artist_name_en
+A0411,zh,SANDEUL,artist_name_en
+A0412,en,Seungmin,artist_name_en
+A0412,ja,Seungmin,artist_name_en
+A0412,zh,Seungmin,artist_name_en
+A0413,en,Lee sang yi,artist_name_en
+A0413,ja,Lee sang yi,artist_name_en
+A0413,zh,Lee sang yi,artist_name_en
+A0414,en,HYNN,artist_name_en
+A0414,ja,HYNN,artist_name_en
+A0414,zh,HYNN,artist_name_en
+A0415,en,MINSEO,artist_name_en
+A0415,ja,MINSEO,artist_name_en
+A0415,zh,MINSEO,artist_name_en
+A0416,en,KyoungSeo,artist_name_en
+A0416,ja,KyoungSeo,artist_name_en
+A0416,zh,KyoungSeo,artist_name_en
+A0417,en,OLIVER,artist_name_en
+A0417,ja,OLIVER,artist_name_en
+A0417,zh,OLIVER,artist_name_en
+A0418,en,Ways,artist_name_en
+A0418,ja,Ways,artist_name_en
+A0418,zh,Ways,artist_name_en
+A0419,en,THE VANE,artist_name_en
+A0419,ja,THE VANE,artist_name_en
+A0419,zh,THE VANE,artist_name_en
+A0420,en,IRO,artist_name_en
+A0420,ja,IRO,artist_name_en
+A0420,zh,IRO,artist_name_en
+A0421,en,YooA,artist_name_en
+A0421,ja,YooA,artist_name_en
+A0421,zh,YooA,artist_name_en
+A0422,en,MIYEON,artist_name_en
+A0422,ja,MIYEON,artist_name_en
+A0422,zh,MIYEON,artist_name_en
+A0423,en,sEODo,artist_name_en
+A0423,ja,sEODo,artist_name_en
+A0423,zh,sEODo,artist_name_en
+A0424,en,XIUMIN,artist_name_en
+A0424,ja,XIUMIN,artist_name_en
+A0424,zh,XIUMIN,artist_name_en
+A0425,en,Onestar,artist_name_en
+A0425,ja,Onestar,artist_name_en
+A0425,zh,Onestar,artist_name_en
+A0426,en,Moon Jong Up,artist_name_en
+A0426,ja,Moon Jong Up,artist_name_en
+A0426,zh,Moon Jong Up,artist_name_en
+A0427,en,Gyeongree,artist_name_en
+A0427,ja,Gyeongree,artist_name_en
+A0427,zh,Gyeongree,artist_name_en
+A0428,en,Urban Zakapa,artist_name_en
+A0428,ja,Urban Zakapa,artist_name_en
+A0428,zh,Urban Zakapa,artist_name_en
+A0429,en,SNUPER,artist_name_en
+A0429,ja,SNUPER,artist_name_en
+A0429,zh,SNUPER,artist_name_en
+A0430,en,Park Boram,artist_name_en
+A0430,ja,Park Boram,artist_name_en
+A0430,zh,Park Boram,artist_name_en
+A0431,en,1415,artist_name_en
+A0431,ja,1415,artist_name_en
+A0431,zh,1415,artist_name_en
+A0432,en,CHANGHA,artist_name_en
+A0432,ja,CHANGHA,artist_name_en
+A0432,zh,CHANGHA,artist_name_en
+A0433,en,Ong Seong Eun,artist_name_en
+A0433,ja,Ong Seong Eun,artist_name_en
+A0433,zh,Ong Seong Eun,artist_name_en
+A0434,en,Lim Mi Hyun,artist_name_en
+A0434,ja,Lim Mi Hyun,artist_name_en
+A0434,zh,Lim Mi Hyun,artist_name_en
+A0435,en,KIM YEON JEONG,artist_name_en
+A0435,ja,KIM YEON JEONG,artist_name_en
+A0435,zh,KIM YEON JEONG,artist_name_en
+A0436,en,Yoon Chae Young,artist_name_en
+A0436,ja,Yoon Chae Young,artist_name_en
+A0436,zh,Yoon Chae Young,artist_name_en
+A0437,en,Park Jung A,artist_name_en
+A0437,ja,Park Jung A,artist_name_en
+A0437,zh,Park Jung A,artist_name_en
+A0438,en,Yoo Yeon-seok,artist_name_en
+A0438,ja,Yoo Yeon-seok,artist_name_en
+A0438,zh,Yoo Yeon-seok,artist_name_en
+A0439,en,Bora,artist_name_en
+A0439,ja,Bora,artist_name_en
+A0439,zh,Bora,artist_name_en
+A0440,en,BANG YEDAM,artist_name_en
+A0440,ja,BANG YEDAM,artist_name_en
+A0440,zh,BANG YEDAM,artist_name_en
+A0441,en,Colde,artist_name_en
+A0441,ja,Colde,artist_name_en
+A0441,zh,Colde,artist_name_en
+A0442,en,Clara C,artist_name_en
+A0442,ja,Clara C,artist_name_en
+A0442,zh,Clara C,artist_name_en
+A0443,en,Yoon Sang Hyun,artist_name_en
+A0443,ja,Yoon Sang Hyun,artist_name_en
+A0443,zh,Yoon Sang Hyun,artist_name_en
+A0444,en,Every Single Day,artist_name_en
+A0444,ja,Every Single Day,artist_name_en
+A0444,zh,Every Single Day,artist_name_en
+A0445,en,Lee Seok Hoon,artist_name_en
+A0445,ja,Lee Seok Hoon,artist_name_en
+A0445,zh,Lee Seok Hoon,artist_name_en
+A0446,en,The Black Skirts,artist_name_en
+A0446,ja,The Black Skirts,artist_name_en
+A0446,zh,The Black Skirts,artist_name_en
+A0447,en,EZ Kim,artist_name_en
+A0447,ja,EZ Kim,artist_name_en
+A0447,zh,EZ Kim,artist_name_en
+A0448,en,Seung Hee,artist_name_en
+A0448,ja,Seung Hee,artist_name_en
+A0448,zh,Seung Hee,artist_name_en
+A0449,en,Jang min ho,artist_name_en
+A0449,ja,Jang min ho,artist_name_en
+A0449,zh,Jang min ho,artist_name_en
+A0450,en,Boramiyu,artist_name_en
+A0450,ja,Boramiyu,artist_name_en
+A0450,zh,Boramiyu,artist_name_en
+A0451,en,Say Sue Me,artist_name_en
+A0451,ja,Say Sue Me,artist_name_en
+A0451,zh,Say Sue Me,artist_name_en
+A0452,en,LAS,artist_name_en
+A0452,ja,LAS,artist_name_en
+A0452,zh,LAS,artist_name_en
+A0453,en,Cho Young Wook & The Soundtrackings,artist_name_en
+A0453,ja,Cho Young Wook & The Soundtrackings,artist_name_en
+A0453,zh,Cho Young Wook & The Soundtrackings,artist_name_en
+A0454,en,LEE KANG WOOK,artist_name_en
+A0454,ja,LEE KANG WOOK,artist_name_en
+A0454,zh,LEE KANG WOOK,artist_name_en
+A0455,en,Cho Kyu Chan,artist_name_en
+A0455,ja,Cho Kyu Chan,artist_name_en
+A0455,zh,Cho Kyu Chan,artist_name_en
+A0456,en,Kim Kwang Jin,artist_name_en
+A0456,ja,Kim Kwang Jin,artist_name_en
+A0456,zh,Kim Kwang Jin,artist_name_en
+A0457,en,Kim Hyung Suk,artist_name_en
+A0457,ja,Kim Hyung Suk,artist_name_en
+A0457,zh,Kim Hyung Suk,artist_name_en
+A0458,en,Christopher Lee,artist_name_en
+A0458,ja,Christopher Lee,artist_name_en
+A0458,zh,Christopher Lee,artist_name_en
+A0459,en,Greg,artist_name_en
+A0459,ja,Greg,artist_name_en
+A0459,zh,Greg,artist_name_en
+A0462,en,Na Yoon Sik,artist_name_en
+A0462,ja,Na Yoon Sik,artist_name_en
+A0462,zh,Na Yoon Sik,artist_name_en
+A0463,en,Park Hyungjun,artist_name_en
+A0463,ja,Park Hyungjun,artist_name_en
+A0463,zh,Park Hyungjun,artist_name_en
+A0464,en,Kim Jun Sung & KIM JI AE,artist_name_en
+A0464,ja,Kim Jun Sung & KIM JI AE,artist_name_en
+A0464,zh,Kim Jun Sung & KIM JI AE,artist_name_en
+A0465,en,Alex,artist_name_en
+A0465,ja,Alex,artist_name_en
+A0465,zh,Alex,artist_name_en
+A0466,en,You,artist_name_en
+A0466,ja,You,artist_name_en
+A0466,zh,You,artist_name_en
+A0467,en,Venny,artist_name_en
+A0467,ja,Venny,artist_name_en
+A0467,zh,Venny,artist_name_en
+A0468,en,Kim Ah Joong,artist_name_en
+A0468,ja,Kim Ah Joong,artist_name_en
+A0468,zh,Kim Ah Joong,artist_name_en
+A0469,en,Dalpalan,artist_name_en
+A0469,ja,Dalpalan,artist_name_en
+A0469,zh,Dalpalan,artist_name_en
